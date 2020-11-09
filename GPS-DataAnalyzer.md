@@ -14,7 +14,7 @@ The nodes can be added, moved, resized, and deleted on/from the map.
 Additionally, the whole map can be deleted whenever required.
 **Golf** implements _import and drawing of shapefiles_ and _zoom system_.
 
-For directions on how to install and run, please head over [here](../Installation)
+For directions on how to install and run, please head over [here](https://github.com/kartik1000/CS308-GPS-DataAnalyzer/wiki/Installation)
 
 ### How to use GPS DataAnalyzer?
 
