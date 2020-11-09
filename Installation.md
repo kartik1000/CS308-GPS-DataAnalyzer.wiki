@@ -14,8 +14,8 @@ pip install shapely
 pip install pyproj
 ```
 
-Now pyQt5 is also required. pyQt4 and less is not tested.
-Download pyQt5 from [ehre](https://www.riverbankcomputing.com/software/pyqt/download5)
+Now, pyQt5 is also required. pyQt4 and less are not tested.
+Download pyQt5 from [here](https://www.riverbankcomputing.com/software/pyqt/download5)
 
 For the tkinter version - the GUI - Pillow (ImageTk) is required: it can be installed directly via pip.
 
