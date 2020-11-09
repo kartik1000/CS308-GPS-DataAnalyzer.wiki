@@ -15,3 +15,14 @@ Additionally, the whole map can be deleted whenever required.
 **Golf** implements _import and drawing of shapefiles_ and _zoom system_.
 
 For directions on how to install and run, please head over [here](../Installation)
+
+### How to use EZ-GIS?
+
+* The _Import Nodes_ button opens up an explorer/finder dialogue box to select a shapefile/xls file and adds a pointer on the map corresponding to the location selected.
+* The _Analyze_ button is a WIP for release v1.0. It is expected to deliver all the statistical information, EZ-GIS is designed for.
+* The two fields below _Analyze_ button are there for the user to enter a _start_ and an _end_ date - the time period for which the data is required.
+* The _Delete Map_ button will delete the entire map, in case required.
+* The _Delete Selected Nodes_ button, intuitively, deletes the selected nodes.
+
+Play along with EZ-GIS and report any issues/feature requests/bugs in the issue tracker.
+We welcome other contributors to the project ;).
