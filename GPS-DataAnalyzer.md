@@ -12,7 +12,6 @@ The scroll wheel or finger touchpad gestures can be used to zoom in and out.
 Left(primary) click will print geo-location i.e. coordinates of the selected point on the map.
 The nodes can be added, moved, resized, and deleted on/from the map.
 Additionally, the whole map can be deleted whenever required.
-**Golf** implements _import and drawing of shapefiles_ and _zoom system_.
 
 For directions on how to install and run, please head over [here](https://github.com/kartik1000/CS308-GPS-DataAnalyzer/wiki/Installation)
 
