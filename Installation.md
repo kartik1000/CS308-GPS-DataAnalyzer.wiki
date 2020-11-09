@@ -1,12 +1,12 @@
 # How to install and run?
 
-EZ-GIS needs three Python libraries:
+GPS DataAnalyzer needs three Python libraries:
 
 * `pyshp` to read shapefiles.
 * `shapely` to convert a multi-polygon into a set of polygons.
 * `pyproj` to translate geo-coordinates (longitude and latitude) into projected coordinates.
 
-So in order to be able to use EZ-GIS, do this on your command line:
+So in order to be able to use GPS DataAnalyzer, do this on your command line:
 
 ```bash
 pip install pyshp
