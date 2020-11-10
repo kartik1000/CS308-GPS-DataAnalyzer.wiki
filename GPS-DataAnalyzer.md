@@ -17,7 +17,7 @@ For directions on how to install and run, please head over [here](https://github
 
 ### How to use GPS DataAnalyzer?
 
-![Application Screenshot](https://github.com/kartik1000/CS308-Assignment-4/blob/main/wiki/ss1.jpeg)
+![Application Screenshot](https://github.com/kartik1000/CS308-Assignment-4/blob/main/wiki/ss1.png)
 
 * The _Import Nodes_ button opens up an explorer/finder dialogue box to select a shapefile/xls file and adds a pointer on the map corresponding to the location selected.
 * The _Analyze_ button is a WIP for release v1.0. It is expected to deliver all the statistical information, GPS DataAnalyzer is designed for.
