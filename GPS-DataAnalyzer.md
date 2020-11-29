@@ -25,11 +25,11 @@ For directions on how to install and run, please head over [here](https://github
 * The _Delete Map_ button will delete the entire map, in case required.
 * The _Delete Selected Way nodes_ button, intuitively, deletes the selected nodes.
 
-##Features
+### Features
 
 * Weather Analysis - Just put a waypoint on the map and hit the button "Weather Analysis". The OpenWeatherMap API returns a wide range of features related to the selected location. The displayed features include temperature, pressure, wind speed and direction, visibility and many more.
 
-*LanSat Analysis - Select a waypoint and enter a time range in the from and to entries. The LandSat Analysis buttons displays a bar plot of the cloud cover fraction of the selected region for easy visualization of the data. You can also download the relevant LandSat data by clicking the Download button. 
+* LanSat Analysis - Select a waypoint and enter a time range in the from and to entries. The LandSat Analysis buttons displays a bar plot of the cloud cover fraction of the selected region for easy visualization of the data. You can also download the relevant LandSat data by clicking the Download button. 
 
 Play along with GPS DataAnalyzer and report any issues/feature requests/bugs in the issue tracker.
 We welcome other contributors to the project ;).
