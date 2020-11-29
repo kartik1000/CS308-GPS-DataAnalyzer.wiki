@@ -17,7 +17,11 @@ Additionally, the whole map can be deleted whenever required.
 For directions on how to install and run, please head over [here](https://github.com/kartik1000/CS308-GPS-DataAnalyzer/wiki/Installation)
 
 ### How to use GPS DataAnalyzer?
-
+![](wiki/interface1.png)
+![](wiki/interface2.png)
+![](wiki/interface3.png)
+![](wiki/interface4.png)
+![](wiki/interface5.png)
 * The _Import Way points_ button opens up an explorer/finder dialogue box to select a shapefile/xls file and adds a pointer on the map corresponding to the location selected.
 * The Weather_analysis_ button is used to give you detailed information on the weather of your last marked coordinate. Ranging from Timezone to Pressure, Humidity, and many other fields.
 * The Landsat_exploration_ button tells the number of scenes at the last selected coordinate from the given start and end date. It also tells us the variation of cloud cover in that region and also gives one to download detailed Landsat data from a given scene. 
