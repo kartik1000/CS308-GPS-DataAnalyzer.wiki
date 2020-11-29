@@ -20,7 +20,7 @@ For directions on how to install and run, please head over [here](https://github
 
 * The _Import Way points_ button opens up an explorer/finder dialogue box to select a shapefile/xls file and adds a pointer on the map corresponding to the location selected.
 * The Weather_analysis_ button is used to give you detailed information on the weather of your last marked coordinate. Ranging from Timezone to Pressure, Humidity, and many other fields.
-* The Landsat_analysis_ button tells the number of scenes at the last selected coordinate from the given start and end date. It also tells us the variation of cloud cover in that region and also gives one to download detailed Landsat data from a given scene. 
+* The Landsat_exploration_ button tells the number of scenes at the last selected coordinate from the given start and end date. It also tells us the variation of cloud cover in that region and also gives one to download detailed Landsat data from a given scene. 
 * The two fields below the Weather_Analysis_ button are there for the user to enter a _start_ and an _end_ date - the time period for which the data is required.
 * The _Delete Map_ button will delete the entire map, in case required.
 * The _Delete Selected Way nodes_ button, intuitively, deletes the selected nodes.
