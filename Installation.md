@@ -1,6 +1,6 @@
 # How to install and run?
 
-GPS DataAnalyzer needs three Python libraries:
+GPS DataAnalyzer is mainly built on Tkinter and apart from that it needs three Python libraries:
 
 * `pyshp` to read shapefiles.
 * `shapely` to convert a multi-polygon into a set of polygons.
