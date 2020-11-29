@@ -17,11 +17,7 @@ Additionally, the whole map can be deleted whenever required.
 For directions on how to install and run, please head over [here](https://github.com/kartik1000/CS308-GPS-DataAnalyzer/wiki/Installation)
 
 ### How to use GPS DataAnalyzer?
-![](wiki/interface1.png)
-![](wiki/interface2.png)
-![](wiki/interface3.png)
-![](wiki/interface4.png)
-![](wiki/interface5.png)
+
 * The _Import Way points_ button opens up an explorer/finder dialogue box to select a shapefile/xls file and adds a pointer on the map corresponding to the location selected.
 * The Weather_analysis_ button is used to give you detailed information on the weather of your last marked coordinate. Ranging from Timezone to Pressure, Humidity, and many other fields.
 * The Landsat_exploration_ button tells the number of scenes at the last selected coordinate from the given start and end date. It also tells us the variation of cloud cover in that region and also gives one to download detailed Landsat data from a given scene. 
@@ -36,4 +32,9 @@ For directions on how to install and run, please head over [here](https://github
 * LanSat Analysis - Select a waypoint and enter a time range in the from and to entries. The LandSat Analysis buttons displays a bar plot of the cloud cover fraction of the selected region for easy visualization of the data. You can also download the relevant LandSat data by clicking the Download button. 
 
 Play along with GPS DataAnalyzer and report any issues/feature requests/bugs in the issue tracker.
-We welcome other contributors to the project ;).
+We welcome other contributors to the project ;)
+
+![](https://github.com/kartik1000/CS308-Assignment-4/blob/main/wiki/interface1.png)
+![](https://github.com/kartik1000/CS308-Assignment-4/blob/main/wiki/interface2.png)
+![](https://github.com/kartik1000/CS308-Assignment-4/blob/main/wiki/interface3.png)
+![](https://github.com/kartik1000/CS308-Assignment-4/blob/main/wiki/interface4.png)
